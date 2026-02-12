@@ -8,3 +8,10 @@ natural disasters spanning 11 countries, covering both native and non-native Eng
   <br>
   <em>Example of a tweet annotated for impacted location and impact type.</em>
 </p>
+## Citation
+
+If you use this repository, code, annotations, or derived data, please cite:
+
+Hameed, S. N., Ranathunga, S., Prasanna, R., Stock, K., & Jones, C. B. (2025). *Extracting Disaster Impacts and Impact Related Locations in Social Media Posts Using Large Language Models*. arXiv preprint arXiv:2511.21753. https://arxiv.org/abs/2511.21753
+
+> Note: The related paper is currently under review. In the meantime, please cite the arXiv version above.

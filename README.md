@@ -8,7 +8,8 @@ natural disasters spanning 11 countries, covering both native and non-native Eng
   <br>
   <em>Example of a tweet annotated for impacted location and impact type.</em>
 </p>
-## Citation
+
+**Citation**
 
 If you use this repository, code, annotations, or derived data, please cite:
 

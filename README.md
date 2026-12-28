@@ -48,8 +48,7 @@ The tweet text is not included. It can be retrieved from the English files of [I
 
 1. Download this repository.
 2. Open `add_text_from_idrisi.ipynb` in Jupyter and run all the cells.
-
-The notebook downloads the IDRISI files, adds the text, disaster event and [HumAID](https://crisisnlp.qcri.org/humaid_dataset) class to each tweet, checks every position, and saves a local copy. No X account is needed. Please do not republish that copy.
+The notebook downloads the IDRISI files. 
 
 ## Changes in this version
 
@@ -66,12 +65,6 @@ If you use this repository, code, annotations, or derived data, please cite:
 Hameed, S. N., Ranathunga, S., Prasanna, R., Stock, K., & Jones, C. B. (2025). *Extracting Disaster Impacts and Impact Related Locations in Social Media Posts Using Large Language Models*. arXiv preprint arXiv:2511.21753. https://arxiv.org/abs/2511.21753
 
 > Note: The related paper is currently under review. In the meantime, please cite the arXiv version above.
-
-Please also cite IDRISI-D, the source of the tweets.
-
-## References
-
-Suwaileh, R., Elsayed, T., & Imran, M. (2023). IDRISI-D: Arabic and English Datasets and Benchmarks for Location Mention Disambiguation over Disaster Microblogs. In *Proceedings of ArabicNLP 2023* (pp. 158–169). https://doi.org/10.18653/v1/2023.arabicnlp-1.14
 
 ## Acknowledgements
 

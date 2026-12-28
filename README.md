@@ -48,6 +48,7 @@ The tweet text is not included. It can be retrieved from the English files of [I
 
 1. Download this repository.
 2. Open `add_text_from_idrisi.ipynb` in Jupyter and run all the cells.
+
 The notebook downloads the IDRISI files. 
 
 ## Changes in this version
@@ -56,7 +57,7 @@ DILC is now in JSONL format, like IDRISI, and its tweet IDs match the IDRISI rel
 
 ## Source
 
-The tweets were selected from [IDRISI-D](https://github.com/rsuwaileh/IDRISI) (Suwaileh et al., 2023), which is also licensed under CC BY 4.0. We added our own annotations. We do not release the tweet text, user identifiers or IDRISI-D's location labels. Tweet IDs and the words quoted from tweets remain subject to [X's developer terms](https://docs.x.com/developer-terms/agreement-and-policy).
+The tweets were selected from [IDRISI-D](https://github.com/rsuwaileh/IDRISI), licensed under CC BY 4.0. We added our own annotations, linked to the tweet IDs. The tweets remain subject to [X's developer terms](https://docs.x.com/developer-terms/agreement-and-policy).
 
 ## Citation
 
